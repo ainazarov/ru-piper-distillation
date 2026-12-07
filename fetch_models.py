@@ -8,7 +8,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
@@ -89,6 +89,14 @@ def fetch_release(names, folder, override):
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     cli = shutil.which("gh")
     repo = resolve_repository(override, Path(__file__).resolve().parent, cli)
+    try:
+        for name in names:
+            download(f"https://github.com/{repo}/releases/download/{TAG}/{name}", folder / name)
+        return
+    except HTTPError as error:
+        if error.code not in {401, 403, 404} or not (token or cli):
+            raise
+
     api = f"https://api.github.com/repos/{repo}/releases"
     if token:
         try:
@@ -102,8 +110,6 @@ def fetch_release(names, folder, override):
         except URLError:
             if not cli:
                 raise
-    if not cli:
-        raise RuntimeError("Authenticate GitHub CLI using 'gh auth login' or set GH_TOKEN with repository Contents read access.")
     command = [cli, "release", "download", TAG, "--repo", repo, "--dir", str(folder), "--clobber"]
     for name in names:
         command += ["--pattern", name]

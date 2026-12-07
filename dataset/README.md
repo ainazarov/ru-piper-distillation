@@ -10,10 +10,9 @@ Qwen3-TTS Base озвучил 420 русских фраз для обучени�
 
 ## Использовать готовый датасет
 
-Из корня репозитория скачайте архив через авторизованный GitHub CLI. Его размер — 50 966 294 байта. Для проверки нужен Python 3.11 или новее.
+Сохраните архив размером 50 966 294 байта в корень репозитория. Выполните команды в Python 3.11 или новее. [Скачать synthetic-corpus.zip](../../../releases/download/v1.0/synthetic-corpus.zip)
 
 ```sh
-gh release download v1.0 --pattern synthetic-corpus.zip
 python -c "import hashlib; f=open('synthetic-corpus.zip','rb'); assert hashlib.file_digest(f,'sha256').hexdigest() == '9c25553ef73cbca38d8644d253ad31c4004fc1c747c4c58f9173799100ee00ac'"
 python -m zipfile -e synthetic-corpus.zip .
 python dataset/verify.py

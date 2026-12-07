@@ -16,15 +16,14 @@
 
 ## Проверить на готовых WAV
 
-Архив содержит 500 синтезированных WAV в пяти наборах и манифест с текстами и SHA-256. Из корня клона репозитория выполните команды ниже. В комплекте для сдачи архив уже лежит в `release/evaluation-audio.zip`.
+Архив содержит 500 синтезированных WAV в пяти наборах и манифест с текстами и SHA-256. Сохраните архив в корень репозитория и выполните команды ниже. [Скачать evaluation-audio.zip](../../../releases/download/v1.0/evaluation-audio.zip)
 
 ```sh
-gh release download v1.0 --pattern evaluation-audio.zip
 python -m zipfile -e evaluation-audio.zip .
 python evaluation/archive.py
 ```
 
-Для повторного распознавания используйте Python 3.11. Скрипт загрузки проверяет ревизии весов Whisper и WeSpeaker. Если они уже есть в `assets/evaluation/`, можно сразу запустить оценку. [Архив оценочных WAV](../../../releases/download/v1.0/evaluation-audio.zip) · [Скрипт расчёта](evaluate.py)
+Для повторного распознавания используйте Python 3.11. Скрипт загрузки проверяет ревизии весов Whisper и WeSpeaker. Если они уже есть в `assets/evaluation/`, можно сразу запустить оценку. [Скрипт расчёта](evaluate.py)
 
 ```sh
 python -m pip install -r evaluation/requirements.txt
