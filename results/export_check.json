@@ -1,0 +1,10 @@
+{
+  "checkpoint_sha256": "738c53eeef3623ff36dbe716f8eb0f770f17dfbf2dfdd76d6c32e59c99ac9c12",
+  "onnx_sha256": "1f1092ae5355dab8f78c8fbb6ef395a6e0cb768e3ee04a147683a608792dc0f6",
+  "rebuilt_onnx_sha256": "1f1092ae5355dab8f78c8fbb6ef395a6e0cb768e3ee04a147683a608792dc0f6",
+  "config_sha256": "c8e3e823313d58b9fe4c398ad10049e712aa012cd47a5ca98486139e2879dff8",
+  "verified_phoneme_lengths": [
+    11,
+    53
+  ]
+}

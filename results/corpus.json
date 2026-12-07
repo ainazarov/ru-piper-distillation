@@ -1,0 +1,14 @@
+{
+  "method": "Whisper-small ASR; exclude only training rows with WER above max_wer",
+  "max_wer": 0.5,
+  "generated": 420,
+  "retained": 413,
+  "validation": 16,
+  "test": 100,
+  "generated_seconds": 1442.72,
+  "retained_seconds": 1422.0,
+  "validation_seconds": 47.6,
+  "train_wer_raw": 0.07835820895522388,
+  "train_wer_retained": 0.07074175824175824,
+  "validation_wer": 0.09411764705882353
+}

@@ -1,0 +1,8 @@
+{
+  "condition": "adapted_test",
+  "files_checked": 100,
+  "words": 699,
+  "errors": 142,
+  "wer": 0.20314735336194564,
+  "items_with_different_scores": []
+}

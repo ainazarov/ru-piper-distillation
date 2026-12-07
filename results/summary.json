@@ -1,0 +1,234 @@
+{
+  "conditions": {
+    "teacher_train": {
+      "n": 100,
+      "words": 734,
+      "insertions": 4,
+      "deletions": 5,
+      "substitutions": 36,
+      "wer": 0.06130790190735695,
+      "speaker_cosine_mean": 0.5691046211123466,
+      "speaker_cosine_median": 0.5762734413146973,
+      "exact_utterances": 67,
+      "audio_seconds": 355.2000000000001,
+      "scoring_seconds": 229.7686391551979,
+      "synthesis_seconds": null,
+      "synthesis_rtf": null
+    },
+    "base_train": {
+      "n": 100,
+      "words": 734,
+      "insertions": 11,
+      "deletions": 17,
+      "substitutions": 109,
+      "wer": 0.18664850136239783,
+      "speaker_cosine_mean": 0.3200049003958702,
+      "speaker_cosine_median": 0.3176548331975937,
+      "exact_utterances": 38,
+      "audio_seconds": 335.25287499999996,
+      "scoring_seconds": 238.13329724781215,
+      "synthesis_seconds": 19.60195896681398,
+      "synthesis_rtf": 0.05846917484843041
+    },
+    "adapted_train": {
+      "n": 100,
+      "words": 734,
+      "insertions": 16,
+      "deletions": 17,
+      "substitutions": 127,
+      "wer": 0.21798365122615804,
+      "speaker_cosine_mean": 0.5251450735330582,
+      "speaker_cosine_median": 0.5269126296043396,
+      "exact_utterances": 32,
+      "audio_seconds": 336.0308125000001,
+      "scoring_seconds": 261.96171617135406,
+      "synthesis_seconds": 19.020824080333114,
+      "synthesis_rtf": 0.05660440463427177
+    },
+    "base_test": {
+      "n": 100,
+      "words": 699,
+      "insertions": 9,
+      "deletions": 22,
+      "substitutions": 156,
+      "wer": 0.2675250357653791,
+      "speaker_cosine_mean": 0.3161571994423866,
+      "speaker_cosine_median": 0.31833717226982117,
+      "exact_utterances": 29,
+      "audio_seconds": 344.8544999999999,
+      "scoring_seconds": 253.9858656800352,
+      "synthesis_seconds": 24.74058246007189,
+      "synthesis_rtf": 0.07174208966411022
+    },
+    "adapted_test": {
+      "n": 100,
+      "words": 699,
+      "insertions": 14,
+      "deletions": 12,
+      "substitutions": 116,
+      "wer": 0.20314735336194564,
+      "speaker_cosine_mean": 0.5356264173984527,
+      "speaker_cosine_median": 0.5461741387844086,
+      "exact_utterances": 34,
+      "audio_seconds": 345.5858124999999,
+      "scoring_seconds": 269.53834776207805,
+      "synthesis_seconds": 21.422401674557477,
+      "synthesis_rtf": 0.06198866070220253
+    }
+  },
+  "comparisons": {
+    "adapted_minus_teacher_train": {
+      "wer_delta": 0.1566757493188011,
+      "wer_delta_ci95": [
+        0.11243386243386243,
+        0.20186253563271803
+      ],
+      "speaker_cosine_delta": -0.04395954757928848,
+      "speaker_cosine_delta_ci95": [
+        -0.05739245166629553,
+        -0.030836724065244205
+      ]
+    },
+    "adapted_minus_base_train": {
+      "wer_delta": 0.031335149863760216,
+      "wer_delta_ci95": [
+        -0.009337127371273714,
+        0.0716206896551724
+      ],
+      "speaker_cosine_delta": 0.20514017313718796,
+      "speaker_cosine_delta_ci95": [
+        0.1908833153732121,
+        0.21890589744597672
+      ]
+    },
+    "adapted_minus_base_test": {
+      "wer_delta": -0.06437768240343347,
+      "wer_delta_ci95": [
+        -0.11126961483594865,
+        -0.02119177751796663
+      ],
+      "speaker_cosine_delta": 0.21946921795606614,
+      "speaker_cosine_delta_ci95": [
+        0.20543593688681722,
+        0.23276652134209871
+      ]
+    }
+  },
+  "bootstrap_seed": 112,
+  "bootstrap_resamples": 2000,
+  "protocol": {
+    "teacher_train": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 3
+    },
+    "base_train": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 3,
+      "model_sha256": "879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841",
+      "config_sha256": "5891b94580ae739a8cdc5d17591db6800333f85164d13599aca893883d99b9eb"
+    },
+    "adapted_train": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 3,
+      "model_sha256": "1f1092ae5355dab8f78c8fbb6ef395a6e0cb768e3ee04a147683a608792dc0f6",
+      "config_sha256": "c8e3e823313d58b9fe4c398ad10049e712aa012cd47a5ca98486139e2879dff8"
+    },
+    "base_test": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 3,
+      "model_sha256": "879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841",
+      "config_sha256": "5891b94580ae739a8cdc5d17591db6800333f85164d13599aca893883d99b9eb"
+    },
+    "adapted_test": {
+      "asr": "Systran/faster-whisper-small",
+      "asr_revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "asr_precision": "int8",
+      "asr_beam_size": 3,
+      "encoder": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+      "encoder_revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+      "versions": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "onnxruntime": "1.31.1",
+        "kaldi-native-fbank": "1.22.3",
+        "piper-tts": "1.8.0",
+        "rapidfuzz": "3.14.3",
+        "scipy": "1.15.2",
+        "soundfile": "0.13.1",
+        "numpy": "1.26.4"
+      },
+      "seed": 112,
+      "threads": 3,
+      "model_sha256": "1f1092ae5355dab8f78c8fbb6ef395a6e0cb768e3ee04a147683a608792dc0f6",
+      "config_sha256": "c8e3e823313d58b9fe4c398ad10049e712aa012cd47a5ca98486139e2879dff8"
+    }
+  }
+}

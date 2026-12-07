@@ -1,0 +1,62 @@
+{
+  "denis": {
+    "validation": {
+      "items": 16,
+      "words": 85,
+      "errors": 23,
+      "wer": 0.27058823529411763,
+      "mean_cosine": 0.3192203901708126,
+      "seconds": 44.675625,
+      "words_per_second": 1.9026034890390455
+    },
+    "first_six": {
+      "items": 6,
+      "words": 32,
+      "errors": 8,
+      "wer": 0.25,
+      "mean_cosine": 0.2875404159228007,
+      "seconds": 17.496375,
+      "words_per_second": 1.82895028255853
+    }
+  },
+  "dmitri": {
+    "validation": {
+      "items": 16,
+      "words": 85,
+      "errors": 28,
+      "wer": 0.32941176470588235,
+      "mean_cosine": 0.21392098348587751,
+      "seconds": 38.89399999999999,
+      "words_per_second": 2.185427058158071
+    },
+    "first_six": {
+      "items": 6,
+      "words": 32,
+      "errors": 4,
+      "wer": 0.125,
+      "mean_cosine": 0.20633466293414435,
+      "seconds": 15.0699375,
+      "words_per_second": 2.1234328277738377
+    }
+  },
+  "ruslan": {
+    "validation": {
+      "items": 16,
+      "words": 85,
+      "errors": 22,
+      "wer": 0.25882352941176473,
+      "mean_cosine": 0.27900777105242014,
+      "seconds": 37.29175,
+      "words_per_second": 2.279324515475943
+    },
+    "first_six": {
+      "items": 6,
+      "words": 32,
+      "errors": 11,
+      "wer": 0.34375,
+      "mean_cosine": 0.27436186373233795,
+      "seconds": 13.862437499999999,
+      "words_per_second": 2.3083963408311132
+    }
+  }
+}
